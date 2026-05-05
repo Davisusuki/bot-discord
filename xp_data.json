@@ -1,0 +1,54 @@
+{
+    "609377981550428190": {
+        "xp": 40,
+        "level": 2,
+        "ataque": 12,
+        "defesa": 11,
+        "velocidade": 11,
+        "hp_max": 105,
+        "items": {},
+        "wins": 4,
+        "losses": 0,
+        "ultima_batalha": "2026-05-04T21:31:43.684348",
+        "streak": 4
+    },
+    "708840538652147774": {
+        "xp": 30,
+        "level": 1,
+        "ataque": 10,
+        "defesa": 10,
+        "velocidade": 10,
+        "hp_max": 100,
+        "items": {},
+        "wins": 0,
+        "losses": 3,
+        "ultima_batalha": "2026-05-04T21:04:49.789710",
+        "streak": 0
+    },
+    "765301320336015372": {
+        "xp": 30,
+        "level": 1,
+        "ataque": 10,
+        "defesa": 10,
+        "velocidade": 10,
+        "hp_max": 100,
+        "items": {},
+        "wins": 0,
+        "losses": 1,
+        "ultima_batalha": "2026-05-04T21:31:43.684356",
+        "streak": 0
+    },
+    "412376157896441862": {
+        "xp": 0,
+        "level": 1,
+        "ataque": 10,
+        "defesa": 10,
+        "velocidade": 10,
+        "hp_max": 100,
+        "items": {},
+        "wins": 0,
+        "losses": 0,
+        "ultima_batalha": null,
+        "streak": 0
+    }
+}
