@@ -5,7 +5,7 @@ __pycache__/
 *.pyo
 *.pyd
 .Python
-
+.env
 venv/
 .venv/
 pip-log.txt
@@ -24,3 +24,17 @@ coverage.xml
 .hypothesis
 .DS_Store
 Thumbs.db
+
+# Ambiente virtual
+.venv/
+
+# Variáveis de ambiente
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Binários grandes
+*.exe
+bot discord/bin/
